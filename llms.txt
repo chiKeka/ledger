@@ -10,7 +10,7 @@ Forecasts are registered claims with locked probabilities, not established facts
 
 ## Public sources
 
-- [Forecast Observatory](https://ledger.brunochikeka.com/): canonical public visual overview of forecasts, outcomes, calibration, evidence and provenance.
+- [Forecast Observatory](https://ledger.brunochikeka.com/): canonical public visual overview of forecasts, outcomes, calibration, evidence and provenance, served at the root by the enabled Vercel project-level observatory rewrite.
 - [Observatory direct page](https://ledger.brunochikeka.com/observatory.html): the same observatory, with the root URL as canonical.
 - [Generated forecast board](https://ledger.brunochikeka.com/index.html): dated, readable board of open and resolved claims, scoring and methodology.
 - [Machine-readable ledger](https://ledger.brunochikeka.com/ledger.json): published forecast data and snapshot date; consult the record and evidence fields directly.
