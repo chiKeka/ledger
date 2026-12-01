@@ -1,0 +1,19 @@
+# The Chikeka Ledger — Forecast Observatory
+
+> A public, dated record of falsifiable forecasts about AI, infrastructure and institutions, with registered probabilities, resolution criteria, outcomes and scoring.
+
+## Archive status
+
+This index describes the published snapshot dated 2026-11-13 at the time the index was prepared. The published archive is a dated snapshot, not a live forecast feed. Check the JSON `updated` field and the observatory's source/provenance view for the current published snapshot date.
+
+Forecasts are registered claims with locked probabilities, not established facts. Read each claim's conditions, resolution and evidence before citing it. Invalidated records and separate methodological experiments are retained for transparency but are not counted as valid scored forecasts. Calibration metrics describe the published archive, not guaranteed future accuracy.
+
+## Public sources
+
+- [Forecast Observatory](https://ledger.brunochikeka.com/): canonical public visual overview of forecasts, outcomes, calibration, evidence and provenance, served at the root by the enabled Vercel project-level observatory rewrite.
+- [Observatory direct page](https://ledger.brunochikeka.com/observatory.html): the same observatory, with the root URL as canonical.
+- [Generated forecast board](https://ledger.brunochikeka.com/index.html): dated, readable board of open and resolved claims, scoring and methodology.
+- [Machine-readable ledger](https://ledger.brunochikeka.com/ledger.json): published forecast data and snapshot date; consult the record and evidence fields directly.
+- [Authoritative public repository](https://github.com/chiKeka/ledger): versioned source and historical revisions of the published board and data.
+- [Research methodology](https://brunochikeka.com/methodology): public context for forecasting, scoring and evidence review.
+- [Bruno Chikeka — research collection](https://brunochikeka.com/): related research and publicly available decision tools.
