@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "claims": [
   {
    "id": "claim-20260610-001",
@@ -10078,6 +10078,12 @@
      "direction": "against",
      "note": "Private annotation withheld from public export.",
      "source_url": "https://anthropic.com/news/investigating-incidents-cybersecurity-evals"
+    },
+    {
+     "date": "2026-12-02",
+     "direction": "against",
+     "note": "Private annotation withheld from public export.",
+     "source_url": "https://www.anthropic.com/news"
     }
    ],
    "resolution": null
@@ -10171,6 +10177,12 @@
      "direction": "supports",
      "note": "Private annotation withheld from public export.",
      "source_url": "https://www.inside.com.tw/article/42657-ai-agent-incidents-openai-anthropic-us-uk-eu-response"
+    },
+    {
+     "date": "2026-12-02",
+     "direction": "supports",
+     "note": "Private annotation withheld from public export.",
+     "source_url": "https://www.aljazeera.com"
     }
    ],
    "resolution": null
@@ -10419,6 +10431,12 @@
      "direction": "against",
      "note": "Private annotation withheld from public export.",
      "source_url": "https://itweb.africa/article/sovereign-ai-data-centres-to-launch-in-africa/6GxRKMYQbYmMb3Wj"
+    },
+    {
+     "date": "2026-12-02",
+     "direction": "supports",
+     "note": "Private annotation withheld from public export.",
+     "source_url": "https://techafricanews.com/2026/10/28/rwanda-ai-partnership-ai-skills-compute-africa/"
     }
    ],
    "resolution": null
@@ -10508,7 +10526,7 @@
    "frameworks": [],
    "update_test": "On or before 2026-11-30 23:59 UTC, a dated post-2026-11-01 announcement on openai.com meeting the specification. Confirmed on dated openai.com direct publication with named African counterpart and new program/office/MoU; disconfirmed on absence through 2026-11-30.",
    "resolve_by": "2026-11-30",
-   "status": "open",
+   "status": "resolved",
    "validity": null,
    "prereg_audit": {
     "date": "2026-11-01T12:17:16Z",
@@ -10542,9 +10560,19 @@
      "direction": "against",
      "note": "Private annotation withheld from public export.",
      "source_url": "https://openai.com/index/introducing-openai-for-chile/"
+    },
+    {
+     "date": "2026-12-02",
+     "direction": "against",
+     "note": "Private annotation withheld from public export.",
+     "source_url": "https://openai.com/news/global-affairs/"
     }
    ],
-   "resolution": null
+   "resolution": {
+    "date": "2026-12-02T12:11:44Z",
+    "outcome": "disconfirmed",
+    "note": "Private annotation withheld from public export."
+   }
   },
   {
    "id": "claim-20261102-001",
@@ -12135,11 +12163,11 @@
   "claim-20261124-003": 219
  },
  "stats": {
-  "scored_n": 118,
+  "scored_n": 119,
   "counts": {
-   "open": 50,
+   "open": 49,
    "confirmed": 59,
-   "disconfirmed": 56,
+   "disconfirmed": 57,
    "partial": 3,
    "unresolvable": 37,
    "withdrawn": 5,
@@ -12155,20 +12183,20 @@
     "skill_vs_coinflip": 0.0315
    },
    "out": {
-    "n": 95,
-    "hit_rate": 0.5789,
-    "brier": 0.2364,
-    "skill_vs_coinflip": 0.0136
+    "n": 96,
+    "hit_rate": 0.5729,
+    "brier": 0.2351,
+    "skill_vs_coinflip": 0.0149
    }
   },
   "matched_coinflip": {
-   "n": 118,
-   "brier_baseline": 0.2436,
-   "skill": 0.0107
+   "n": 119,
+   "brier_baseline": 0.2437,
+   "skill": 0.0119
   },
   "public_calibration": {
    "status": "active",
-   "scored_n": 118,
+   "scored_n": 119,
    "threshold": 10,
    "buckets": {
     "10-19": {
@@ -12182,9 +12210,9 @@
      "hit_rate": 0.417
     },
     "30-39": {
-     "n": 12,
-     "mean_confidence": 0.335,
-     "hit_rate": 0.125
+     "n": 13,
+     "mean_confidence": 0.334,
+     "hit_rate": 0.115
     },
     "40-49": {
      "n": 17,
@@ -12226,20 +12254,20 @@
     "skill_vs_coinflip": null
    },
    "twin": {
-    "n": 118,
-    "hit_rate": 0.5127,
-    "brier": 0.2329,
-    "skill_vs_coinflip": 0.0171
+    "n": 119,
+    "hit_rate": 0.5084,
+    "brier": 0.2318,
+    "skill_vs_coinflip": 0.0182
    }
   },
   "bruno_committed_twin_numbered": 0,
-  "brier": 0.2329,
-  "skill_vs_coinflip": 0.0171,
+  "brier": 0.2318,
+  "skill_vs_coinflip": 0.0182,
   "base_rate": {
-   "n": 118,
-   "brier_base": 0.2398,
-   "brier_twin": 0.2329,
-   "skill": 0.0069
+   "n": 119,
+   "brier_base": 0.2383,
+   "brier_twin": 0.2318,
+   "skill": 0.0065
   },
   "market": {
    "n": 10,
@@ -12254,8 +12282,8 @@
    "skill_vs_base": 0.0053
   },
   "clusters": {
-   "effective_n": 90,
-   "brier_cluster_collapsed": 0.2333
+   "effective_n": 91,
+   "brier_cluster_collapsed": 0.2318
   },
   "paired": {
    "n": 0,
@@ -12265,18 +12293,18 @@
   },
   "ci": {
    "skill_vs_coinflip": {
-    "lo": -0.0114,
-    "hi": 0.0428,
+    "lo": -0.0101,
+    "hi": 0.0444,
     "distinguishable": false
    },
    "skill_vs_matched_coinflip": {
-    "lo": -0.0166,
-    "hi": 0.0371,
+    "lo": -0.0154,
+    "hi": 0.0389,
     "distinguishable": false
    },
    "skill_vs_base_rate": {
-    "lo": -0.0092,
-    "hi": 0.0251,
+    "lo": -0.0097,
+    "hi": 0.0243,
     "distinguishable": false
    },
    "skill_vs_market": {
@@ -12288,8 +12316,8 @@
  },
  "snapshot": {
   "schema_version": 1,
-  "generated_at": "2026-12-01T13:38:28Z",
-  "source_as_of": "2026-12-01T12:54:05Z",
-  "id": "bf9e1186972bc642d2bd946c0ecb2523991c21f705ca087f228647e70746cfe9"
+  "generated_at": "2026-12-02T12:20:56Z",
+  "source_as_of": "2026-12-02T12:18:58Z",
+  "id": "7f34686c35d98427f4eed4ab2f75e559c8cab046b05b0ed6598b154375788022"
  }
 }
